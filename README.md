@@ -2,7 +2,7 @@
 
 > Atividade de reposição de aula — 16/03
 
-![Contador App](./contador.jpeg)
+![Contador App](https://github.com/user-attachments/assets/cd94c897-c273-46eb-af27-e248e658ad76)
 
 ---
 
